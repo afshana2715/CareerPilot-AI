@@ -1,0 +1,16 @@
+# Angular
+frontend/careerpilot-ui/node_modules/
+frontend/careerpilot-ui/.angular/
+frontend/careerpilot-ui/dist/
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
