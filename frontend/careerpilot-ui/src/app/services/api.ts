@@ -11,4 +11,8 @@ export class Api {
   getData() {
     return this.http.get(`${this.apiUrl}`);
   }
+
+  sendQuestion(question: string) {
+    return this.http.post(`${this.apiUrl}ask`, { question });
+  }
 }

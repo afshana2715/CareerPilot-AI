@@ -1,3 +1,11 @@
 <h1>CareerPilot AI</h1>
 
-<h2>{{ message }}</h2>
+<p>{{ message }}</p>
+<div class="container">
+  <input [(ngModel)]="question" placeholder="Ask a question..." />
+  <br><br/>
+  <button (click)="askAI()">Ask</button>
+
+<hr>
+<h2> AI response</h2>
+</div>
