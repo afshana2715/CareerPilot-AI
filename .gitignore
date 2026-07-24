@@ -6,6 +6,7 @@ frontend/careerpilot-ui/dist/
 # Python
 backend/venv/
 backend/__pycache__/
+backend/services/__pycache__/
 backend/*.pyc
 
 # VS Code
@@ -14,3 +15,4 @@ backend/*.pyc
 # OS
 .DS_Store
 Thumbs.db
+.env
