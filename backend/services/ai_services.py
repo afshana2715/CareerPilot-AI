@@ -16,7 +16,10 @@ model = genai.GenerativeModel("gemini-flash-latest")
 
 class AIService:
 
-    def get_response(self, question):
+   def get_response(self, question):
+    try:
+        response = model.generate_content(question)
+        return response.text
 
-       response = model.generate_content(question)
-       return response.text
+    except Exception as e:
+        return f"Error: {str(e)}"
